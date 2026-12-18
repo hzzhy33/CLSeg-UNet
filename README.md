@@ -1,4 +1,4 @@
-# Lip-Segment-U-Net-Fuzzy-Fusion
+# CLSeg-UNet
 
 ## Ⅰ. Introduction
 This repository implements a dual-path U-Net framework called CLSeg-UNet that integrates edge detection and fuzzy logic reasoning for robust lip segmentation, including data preparation, training, inference and evaluation utilities. An additional U-Net path is designed to fully exploit the edge information as an auxiliary to facilitate regional feature learning. A Gaussian convolution module is introduced to the fuzzy fusion module to transform the sharp edges in edge feature maps into more diffuse, fuzzy edges to better compensate for the deviation from ground-truth lip edges. A progressive training strategy is proposed to fully consider the difference of convergence rate of two U-Net paths.
